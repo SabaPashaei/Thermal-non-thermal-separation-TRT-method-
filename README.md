@@ -2,7 +2,7 @@
 GLOSTAR Project
 
 Thermal & Non-Thermal Separation Pipeline
-Magnetic field code
+& Magnetic field code
 
 👩‍💻 Developed by Saba Pashaei
 Affiliation: IPM
